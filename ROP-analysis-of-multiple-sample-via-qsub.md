@@ -31,3 +31,8 @@ Please follow the following steps:
 ```
 ls run*sh | awk '{i+=1;print "qsub -cwd -V -N rop"i" -l h_data=16G,time=24:00:00 "$1}' > all.sh
 ```
+
+Now you have `all.sh` with individual qsub command per sample. To run all the qsubs from `all.sh` do the following:
+
+- chmod u+x all.sh
+- nohup ./all.sh &
