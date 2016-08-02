@@ -20,7 +20,7 @@ while read line; do echo "<your command here>" > run_${line}.sh; done < <path to
 while read line; do echo "python /u/home/s/serghei/code2/rop/rop.py --qsubArray --skipQC /u/home/b/brigitta/scratch/gtex/data/${line}.fasta $PWD/${line}" > run_${line}.sh; done<../sample.txt
 
 
-
+```
 
 
 
