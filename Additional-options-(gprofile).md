@@ -31,7 +31,7 @@ while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py $
 Please follow the following steps to submit jobs per samples: 
 
 ```
-ls run*sh | awk '{i+=1;print "qsub -cwd -V -N rop"i" -l h_data=16G,time=24:00:00 "$1}' > all.sh
+ls run*sh | awk '{i+=1;print "qsub -cwd -V -N gprofile"i" -l h_data=16G,time=24:00:00 "$1}' > all.sh
 ```
 
 Now you have all.sh with individual qsub command per sample. To run all the qsubs from all.sh do the following:
