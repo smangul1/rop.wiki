@@ -24,7 +24,7 @@ Then run :
 
 ```
 mkdir gprofileOut
-while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py ${line}.bam gprofileOut/${line}.csv --perCategory --mouse">run_${line}.sh; done<samples.txt
+while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py /u/home/s/svandrie/nobackup-kmartin/FinalBams/${line}.bam gprofileOut/${line}.csv --perCategory --mouse">run_${line}.sh; done<samples.txt
 
 ```
 
