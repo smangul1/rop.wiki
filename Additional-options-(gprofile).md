@@ -23,7 +23,7 @@ Create samples.txt with all the file names (with no extension).
 Then run : 
 
 ```
-while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py ${line}.bam gprofile/${line}.csv --perCategory --mouse">rin_${line}.sh; done<samples.txt
+while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py ${line}.bam gprofile/${line}.csv --perCategory --mouse">run_${line}.sh; done<samples.txt
 
 ```
 
