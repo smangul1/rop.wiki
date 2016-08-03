@@ -28,7 +28,7 @@ Then run :
 
 ```
 mkdir gprofileOut
-while read line ;do echo "python /u/home/s/serghei/collab/code/rop/gprofile.py /u/home/s/svandrie/nobackup-kmartin/FinalBams/${line}.bam /u/home/s/svandrie/nobackup-kmartin/gprofileOut/gprofileOut/${line}.csv --perCategory --mouse">run_${line}.sh; done<samples.txt
+while read line ;do echo ". /u/local/Modules/default/init/modules.sh" >run_${line}.sh; echo "module load python/2.7.3" >>run_${line}.sh; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py /u/home/s/svandrie/nobackup-kmartin/FinalBams/${line}.bam /u/home/s/svandrie/nobackup-kmartin/gprofileOut/gprofileOut/${line}.csv --perCategory --mouse">>run_${line}.sh;done<samples.txt
 
 ```
 
