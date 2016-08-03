@@ -18,7 +18,11 @@ You need to create gProfile15 before running this command.
 python /u/home/s/serghei/collab/code/rop/gprofile.py mapped_SJV040_CGAT.bam gProfile15/mapped_SJV040_CGAT.csv --perCategory --mouse
 ``` 
 
-Create samples.txt with all the file names (with no extension). 
+Create samples.txt with all the file names (with no extension). One way do it is to use `awk`:
+
+```
+ls *bam | awk -F ".bam" '{print $1}'>samples.txt 
+```
 
 Then run : 
 
