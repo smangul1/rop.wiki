@@ -28,6 +28,22 @@ while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py $
 
 ```
 
+Please follow the following steps to submit jobs per samples: 
+
+```
+ls run*sh | awk '{i+=1;print "qsub -cwd -V -N rop"i" -l h_data=16G,time=24:00:00 "$1}' > all.sh
+```
+
+Now you have all.sh with individual qsub command per sample. To run all the qsubs from all.sh do the following:
+
+```
+chmod u+x all.sh
+nohup ./all.sh &
+```
+
+
+##Output of the gprofile
+
 By using --perCategory option `gprofile.py` will generate the following:
 
 * A summary of the read assignment per chromosome. A separate file per chromosome will be created in `mapped_SJV040_CGAT_perCategory` directory. 
