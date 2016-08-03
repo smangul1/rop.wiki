@@ -112,5 +112,19 @@ Asf1a,0,8,0,0,0
 F630110N24Rik,1,2,0,0,0
 ```
 
+##What program will output while running?
 
+This is expected output of the program:
 
+```
+Mouse annotations are used ...
+Load gene annotations ...
+Load /u/home/galaxy/collaboratory/serghei/code/rop/source/gprofile/annotations/mouse/bedPrepared/UTR3_NCBIM37_prepared.bed
+Load /u/home/galaxy/collaboratory/serghei/code/rop/source/gprofile/annotations/mouse/bedPrepared/UTR5_NCBIM37_prepared.bed
+Load /u/home/galaxy/collaboratory/serghei/code/rop/source/gprofile/annotations/mouse/bedPrepared/CDS_NCBIM37_prepared.bed
+Load /u/home/galaxy/collaboratory/serghei/code/rop/source/gprofile/annotations/mouse/bedPrepared/geneCoordinates_NCBIM37.bed
+Open bam file /u/home/s/svandrie/nobackup-kmartin/FinalBams/SJV040_TCGA_PCRDuplicatesCollapsed_sort.bam
+Process chr 1
+Process chr 2
+...
+```
