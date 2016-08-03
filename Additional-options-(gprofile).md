@@ -12,9 +12,20 @@ readName,chr,category, geneID,geneName
 
 This is an example how to run gprofile with `--perCategory` and `--mouse` options:
 
+You need to create gProfile15 before running this command. 
+
 ```
 python /u/home/s/serghei/collab/code/rop/gprofile.py mapped_SJV040_CGAT.bam gProfile15/mapped_SJV040_CGAT.csv --perCategory --mouse
 ``` 
+
+Create samples.txt with all the file names (with no extension). 
+
+Then run : 
+
+```
+while read line do; echo "python /u/home/s/serghei/collab/code/rop/gprofile.py ${line}.bam gprofile/${line}.csv --perCategory --mouse">rin_${line}.sh; done<samples.txt
+
+```
 
 By using --perCategory option `gprofile.py` will generate the following:
 
