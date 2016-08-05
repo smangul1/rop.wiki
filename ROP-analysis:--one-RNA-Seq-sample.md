@@ -110,7 +110,7 @@ The directory contains individual directions for each types of the ROP analysis.
 
 ###Genomic profile of RNA-Seq
 
-To get the genomic profile of the mapped reads use `gprofile.py`. It required pysam to be installed. On the hoffman2 you may use `module` command to load pysam as follows:
+To get the genomic profile of the mapped reads use `gprofile.py`. It requires pysam to be installed. On the hoffman2 you may use `module` command to load pysam as follows:
 
 
 ```
