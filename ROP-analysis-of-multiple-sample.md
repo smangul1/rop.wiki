@@ -1,4 +1,4 @@
-Here we describe how to run ROP for multiple samples using job array (hoffman2). Consider using this approach if the number of samples is higher than the number of jobs you are allowed to submit on the cluster. This tutorial was prepared by  William Van (wvanderwey@ucla.edu ) during the [we](wer)B.I.G. Summer Program at QCBio, UCLA. 
+Here we describe how to run ROP for multiple samples using job array (hoffman2). Consider using this approach if the number of samples is higher than the number of jobs you are allowed to submit on the cluster. This tutorial was prepared by  William Van (wvanderwey@ucla.edu ) during [B.I.G. Summer Program](http://qcb.ucla.edu/big-summer/) at QCBio, UCLA. 
 
 Run ROP for all the samples at once :
 
