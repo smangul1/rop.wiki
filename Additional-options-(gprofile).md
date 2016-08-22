@@ -45,6 +45,11 @@ chmod u+x all.sh
 nohup ./all.sh &
 ```
 
+Alternatively, you can use `runGprofile.sh` (to be available in 1.0.6 release), as follows:
+
+```
+~/code/SarahSeq/SarahSeq-master/runGprofile.sh /u/home/s/svandrie/nobackup-kmartin/testBam/ $PWD/testGprofile/
+```
 
 ##Output of the gprofile
 
