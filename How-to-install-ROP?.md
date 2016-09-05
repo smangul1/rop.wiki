@@ -14,6 +14,12 @@ cd rop
 python getDB.py ~/
 ```
 
+
+If you planning to use ROP for mouse, you need to download `db_mouse`, using the following command:
+
+```
+python getDB.py --organism mouse ~/
+```
 Make sure you have enougth (50G) space in `~/` to store the database. 
 
 Where `~/` means that you are downloading the `db` in your home directory. After running `python getDB.py ~/`, please check the `~/db_human/`. You expect to see the following subdirectories in the `db_human` directory:
