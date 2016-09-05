@@ -14,26 +14,26 @@ cd rop
 python getDB.py ~/
 ```
 
-Where `~/` means that you are downloading the `db` in your home directory. After running `python getDB.py ~/`, please check the `~/db/`. You expect to see the following subdirectories in the `db` directory:
+Make sure you have enougth (50G) space in `~/` to store the database. 
+
+Where `~/` means that you are downloading the `db` in your home directory. After running `python getDB.py ~/`, please check the `~/db_human/`. You expect to see the following subdirectories in the `db_human` directory:
 
 ```
-drwxr-xr-x 3 serghei eeskin 20480 Mar 31 14:22 antibody
-drwxr-xr-x 2 serghei eeskin  8192 Jun 28 01:42 bacteria
-drwxr-xr-x 2 serghei eeskin  4096 Jun 27 13:03 bowtie2Index
-drwxr-xr-x 2 serghei eeskin  4096 Jun 28 17:37 BWAIndex
-drwxr-xr-x 2 serghei eeskin 16384 Jun 27 22:57 eupathdb
-drwxr-xr-x 2 serghei eeskin  4096 Nov 19  2015 metaphlan
-drwxr-xr-x 3 serghei eeskin  4096 Mar 31 14:22 repeats
-drwxr-xr-x 2 serghei eeskin  4096 Mar 31 14:22 rRNA
-drwxr-xr-x 2 serghei eeskin  4096 Jun 27 23:24 virus
+drwxr-xr-x 3 serghei eeskin 20480 Aug 10 13:46 antibody
+drwxr-xr-x 2 serghei eeskin  8192 Aug 10 13:50 bacteria
+drwxr-xr-x 2 serghei eeskin  4096 Aug 10 13:45 bowtie2Index
+drwxr-xr-x 2 serghei eeskin  4096 Aug 10 13:46 BWAIndex
+-rw-r--r-- 1 serghei eeskin   377 Sep  5 06:42 cookies.txt
+drwxr-xr-x 2 serghei eeskin 16384 Aug 10 13:48 eupathdb
+drwxr-xr-x 2 serghei eeskin  4096 Aug 10 13:46 metaphlan
+drwxr-xr-x 2 serghei eeskin  4096 Aug 20 21:44 repeats
+drwxr-xr-x 2 serghei eeskin  4096 Aug 10 13:44 rRNA
+drwxr-xr-x 2 serghei eeskin  4096 Aug 10 13:46 virus
 ```
 
 
-To be sure that the db download was successful, please check the rop directory. Given that you are at `rop` directory, run `ls -l`. Make sure you see `db -> /u/home/s/serghei/project/db/`. This is the link pointing to the `db` you downlaoded. 
+To be sure that the db download was successful, please check the rop directory. Given that you are at `rop` directory, run `ls -l`. Make sure you see `db_human -> /u/home/s/serghei/project/db_human/`. This is the link pointing to the `db` you downlaoded. 
 
-
-
-Alternatively, you can specify any directory you want the `db`.  Please the help message of `getDB.py`
 
 
 In the versions prior to 1.0.3 the `getDB.py` was named as `installation.py`. Upgrading to the latest version is strongly encouraged. 
