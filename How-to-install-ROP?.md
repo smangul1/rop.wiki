@@ -48,28 +48,32 @@ Prior to the release 1.0.3 refDB was downloaded to the ROP directory. Now the lo
 The full list of parameters of 'getDB.py' can be accessed from the help message:
 
 ```
-usage: python rop.py [-h] [--repeat] [--immune] [--metaphlan] [--circRNA]
-                     [--microbiome] [--link2db] [--f]
+usage: python rop.py [-h] [--organism ORGANISM] [--repeat] [--immune]
+                     [--metaphlan] [--circRNA] [--microbiome] [--link2db]
+                     [--f]
                      dirDB
 
 optional arguments:
-  -h, --help    show this help message and exit
+  -h, --help           show this help message and exit
 
 Necessary Inputs:
-  dirDB         directory where the reference databases will be downloaded
+  dirDB                directory where the reference databases will be
+                       downloaded
 
 Select Database (multi-selection is possible):
-  --repeat      Set up database for repeat sequences ONLY (lost repeat reads)
-  --immune      Set up database for VDJ gene segments of B cell and T cell
-                receptors ONLY (immune reads)
-  --metaphlan   Set up database for Metaphlan2 ONLY
-  --circRNA     Set up database for circular RNAs ONLY
-  --microbiome  Set up database for microbime ONLY
+  --organism ORGANISM  downloads the (mouse) version of the database files
+  --repeat             Set up database for repeat sequences ONLY (lost repeat
+                       reads)
+  --immune             Set up database for VDJ gene segments of B cell and T
+                       cell receptors ONLY (immune reads)
+  --metaphlan          Set up database for Metaphlan2 ONLY
+  --circRNA            Set up database for circular RNAs ONLY
+  --microbiome         Set up database for microbiome ONLY
 
 Connect database with the new release:
-  --link2db     Connect the existing reference database with ROP
-  --f           Reconnects the ROP to the new database. Please note the
-                existing link will removed
+  --link2db            Connect the existing reference database with ROP
+  --f                  Reconnects the ROP to the new database. Please note the
+                       existing link will removed
 ```
 
 
