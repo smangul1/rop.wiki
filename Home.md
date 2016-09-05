@@ -23,7 +23,10 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 
 ###The following wiki articles are prepared to help people planning to extend or improve ROP tool.  
  
-######[How to prepare the ROP reference database for a new organism](https://github.com/smangul1/rop/wiki/How-to-prepare-the-ROP-reference-database-for-a-new-organism)
+* ######[How to prepare the ROP reference database for a new organism](https://github.com/smangul1/rop/wiki/How-to-prepare-the-ROP-reference-database-for-a-new-organism)
+* ######[How to prepare gene annotations for gprofile](https://github.com/smangul1/rop/wiki/How-to-prepare-gene-annotations-for-gprofile)
+
+
 
 
 Please do not hesitate to contact us (smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
