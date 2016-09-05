@@ -11,3 +11,34 @@ The program takes two parameters, an ROP output file and the directory where new
 The SLR script requires a repBase file in the same directory location as the script itself. This file should include all elements that the reads are matched up to.
 
 For example:
+
+```
+HERVH-ERV1-Eutheria
+X21_LINE-CR1-Mammalia
+UCON50-hAT-Mammalia
+Charlie22a-hAT-Mammalia
+PrimLTR79-ERV1-Homo sapiens
+LTR89-ERV3-Mammalia
+TIGGER5-Mariner/Tc1-Homo sapiens
+LTR25-int-ERV1-Primates
+HERV18-Endogenous Retrovirus-Homo sapiens
+UCON55-SINE2/tRNA-Mammalia
+MER21I-ERV1-Homo sapiens
+LTR1F2-ERV1-Primates
+Tigger3c-Mariner/Tc1-Primates
+LTR13-ERV2-Homo sapiens
+X9a_DNA-DNA transposon-Mammalia
+EUTREP16-EUTREP16-Eutheria
+UCON96-Repetitive element-Mammalia
+LTR14B-ERV2-Homo sapiens
+ALR2-SAT-Homo sapiens
+```
+
+Both output files will return the number of reads that matched to each element, even in that number is 0. See more details below for more information about the organization of the output files.
+
+###Part 2: Parameters the Script Takes
+
+The script takes two parameters.
+
+First, it takes in a `.tsv` file of ROP output data. The absolute path of the data should be provided after the python script is called. The file of output results should look like this:
+
