@@ -17,8 +17,8 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 ######[Source of every last read](https://github.com/smangul1/rop/wiki/Source-of-every-last-read)
 ######[Additional options](https://github.com/smangul1/rop/wiki/Additional-options)
 ######[Additional options (gprofile)](https://github.com/smangul1/rop/wiki/Additional-options-(gprofile))
-*[How to calculate immune diversity?](https://github.com/smangul1/rop/wiki/How-to-calculate-immune-diversity%3F)
-*[Effect of the read length over the ability to infer VDJ recombinations](https://github.com/smangul1/rop/wiki/Effect-of-the-read-length-over-the-ability-to-infer-VDJ-recombinations)
+* [How to calculate immune diversity?](https://github.com/smangul1/rop/wiki/How-to-calculate-immune-diversity%3F)
+* [Effect of the read length over the ability to infer VDJ recombinations](https://github.com/smangul1/rop/wiki/Effect-of-the-read-length-over-the-ability-to-infer-VDJ-recombinations)
 
 
 The following wiki articles are prepared to help people planning to extend or improve ROP tool.  
