@@ -1,9 +1,3 @@
-[Text here is in beta version. To be updated soon]
+Given the bam file with both mapped and unmapped reads use the following command to extract the unmapped reads:
 
-
-
-Here we will provide instruction how to map reads and save the unmapepd reads in .fastq or .bam format
-
-The size of the original reads (.fastq) is 6.5G.
-
-[to be updated soon] 
+```samtools view -f 0x4 GTEX-N7MS-0009.bam | awk 'BEGIN{OFS=""}{print "@",$1,"\n",$10,"\n+\n",$11;}' >GTEX-N7MS-0009_unmapped.fastq```
