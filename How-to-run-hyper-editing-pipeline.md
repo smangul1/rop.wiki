@@ -1,4 +1,4 @@
-Identification of hyper-edited reads is not included in the current release of ROP. We are planning to include it in next release.
+Identification of hyper-edited reads is not included in the current release of ROP. We are planning to include it in next the release.
 
 Here we provide detailed instructions (prepared by Kevin Hsieh and Linus Chen) on how to identify hyper-edited reads using HE-pipeline downloaded from here:http://levanonlab.ls.biu.ac.il/resources/zip.
 
