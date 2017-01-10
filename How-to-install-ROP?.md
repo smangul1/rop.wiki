@@ -5,7 +5,7 @@ wget https://sourceforge.net/projects/rop2/files/latest/download/rop.tar.gz
 tar -zxvf rop.tar.gz
 ```
 
-Now we require installation using `INSTALL.sh`. (No installation is required in version previous to v1.0.6)
+Now we require installation using `INSTALL.sh`. (No installation is required in versions previous to v1.0.6)
 
 
 
