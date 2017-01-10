@@ -1,6 +1,6 @@
 ## antibodyProfile directory
 
-## Note: This is relevant to versions of ROP using IgBLAST (versions <1.0.6). Starting with ROP v1.0.6, we we have switched from IgBLAST to ImReP to profile B and T cell receptor repertoires.  ImReP shows superior accuracy compared to existing tools  (see our manuscript “Profiling adaptive immune repertoires across multiple human tissues by RNA Sequencing” available at bioRxiv).
+### Note: This is relevant to versions of ROP using IgBLAST (versions <1.0.6). Starting with ROP v1.0.6, we we have switched from IgBLAST to ImReP to profile B and T cell receptor repertoires.  ImReP shows superior accuracy compared to existing tools  (see our manuscript “Profiling adaptive immune repertoires across multiple human tissues by RNA Sequencing” available at bioRxiv).
 
 This directory contains the output of [Step 5. B and T lymphocytes profiling](https://github.com/smangul1/rop/wiki/What-is-ROP%3F). 
 
