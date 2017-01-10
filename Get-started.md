@@ -34,9 +34,11 @@ ROP is an intensive pipeline requiring substantial amount of computations resour
 ROP requires two mandatory command line arguments, i.e. (1) the unmapped reads and (2) the directory to save the results of ROP.
 
 ```
-usage: python rop.py [-h] [--qsub] [--qsubArray] [--b] [--skipLowq] [--skipQC]
-                     [--circRNA] [--immune] [--gzip] [--quiet] [--dev]
-                     [--license]
+usage: python rop.py [-h] [--qsub] [--qsubArray] [--maui]
+                     [--organism ORGANISM] [--b] [--gzip] [--skipLowq]
+                     [--skipQC] [--skipPreliminary] [--repeat] [--circRNA]
+                     [--immune] [--microbiome] [--outGz] [--rezip] [--clean]
+                     [--quiet] [--dev] [--nonReductive] [--f]
                      unmappedReads dir
 ```
 
