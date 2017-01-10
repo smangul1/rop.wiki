@@ -5,9 +5,14 @@ wget https://sourceforge.net/projects/rop2/files/latest/download/rop.tar.gz
 tar -zxvf rop.tar.gz
 ```
 
-No installation is required. The ROP comes with no pre-requirements except Python 2.7. Python 2.7 is required to be installed on the cluster you are planning to perform the analysis. ROP is distributed with several open source components that were developed by other groups (see section Third Party software from [here](https://sergheimangul.wordpress.com//rop/)).
+Now we require installation using `INSTALL.sh`. (No installation is required in version previous to v1.0.6)
 
-ROP requires the prepared reference databases for human and microbial sequences, which can be download as shown bellow. 
+
+
+ROP requires Python 2.7. Please ensure that Python 2.7 is available on your system. This `INSTALL.sh` script will install all other prerequisite software (no administrator permissions required). ROP is distributed with several open source components that were developed by other groups (see section Third Party software from [here](https://sergheimangul.wordpress.com//rop/)).
+
+
+In addition, please use `getDB.py` to download prepared reference database(s), which can be download as shown bellow. 
 
 ```
 cd rop
@@ -20,7 +25,7 @@ If you planning to use ROP for mouse, you need to download `db_mouse`, using the
 ```
 python getDB.py --organism mouse ~/
 ```
-Make sure you have enougth (50G) space in `~/` to store the database. 
+Make sure you have enough (50G) space in `~/` to store the database. 
 
 Where `~/` means that you are downloading the `db` in your home directory. After running `python getDB.py ~/`, please check the `~/db_human/`. You expect to see the following subdirectories in the `db_human` directory:
 
