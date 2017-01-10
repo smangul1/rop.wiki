@@ -24,6 +24,10 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 * [How to run hyper editing pipeline?](https://github.com/smangul1/rop/wiki/How-to-run-hyper-editing-pipeline)
 * [Summary statistics for lost repeat elements](https://github.com/smangul1/rop/wiki/Summary-statistics-for-lost-repeat-elements)
 
+The following wiki articles refer to the features which are no longer supported:
+
+* [ROP output details (IgBLAST)](https://github.com/smangul1/rop/wiki/ROP-output-details-(IgBLAST))
+
 The following wiki articles are prepared to help those, who are planning to extend or improve ROP tool.  
  
 * [How to prepare the ROP reference database for a new organism](https://github.com/smangul1/rop/wiki/How-to-prepare-the-ROP-reference-database-for-a-new-organism)
