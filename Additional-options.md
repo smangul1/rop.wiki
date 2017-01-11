@@ -9,11 +9,11 @@ python rop.py --skipQC example/test.fa example/ropOut60/
 
 In case you are interested in unmapped reads with the reads from QC step to be filtered out, please use `--dev` option to save the `afterQC.fastq`.  
 
-##Analysis of interest 
+##Targeted analysis  
 
 Functionality to run the analysis of interest has been added in [ROP  1.0.1](https://sourceforge.net/projects/rop2/files/) (release 05/16/2016). Note that (step 1) QC and  (step 2) Remapping to human references (lost human reads) are mandatory. Please use the following option to run the analysis of interest:
 
-* the --immune option now allows to run the antibody profiling only
+* the --immune option now allows to run the immune profiling only
 * the --microbiome option now allows to run the microbiome profiling only
 * the --repeat option now allows to run the lost repeat profiling only
 
