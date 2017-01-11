@@ -1,3 +1,5 @@
+[To be updated for ImReP output]
+
 Based on IgBLAST result one can quantify immune response based on the combinatorial diversity of BCR and TCR loci. We consider reads spanning V(D)J recombinations and estimate the relative proportion of each recombination. Per sample immune diversity is estimated  measured	using	the	alpha diversity (measured by Shannon entropy)	and incorporates total	number	of	V(D)J	combinations	and	their	relative	
 proportions. 
 
