@@ -111,12 +111,12 @@ An example of ImRep output:
 -rw-r--r-- 1 serghei eeskin 25248 Jan 10 15:33 unmapped_afterImmune.fasta
 ```
 
-Where, full_cdr3.txt  files containing full-length CDR3 sequences and corresponding V(D)J recombinations. Full-length CDR3 sequences are assembled from reads spanning V(D)J recombinations, i.e. portion of the read mapped to V gene and a portion of the read mapped to J gene.  
+Where, full_cdr3.txt  files containing full-length CDR3 sequences and corresponding V(D)J recombinations. Full-length CDR3 sequences are assembled from reads spanning V(D)J recombinations (Figure Overview of ImReP b), i.e. a read with one end mapped to V gene and another end mapped to J gene.  
 
 
-CDR3 is defined as the sequence of amino acids between the cysteine on the left and phenylalanine (for TCR and BCR(IG)) or tryptophan (for IGH) on the right of the junction.
+CDR3 is defined as the sequence of amino acids between the cysteine on the left and phenylalanine (for TCR and BCR(IG)) or tryptophan (for IGH) on the right of the junction. An example of CDR3 from IGH chain : CARQGFINGSSGRWYYGMDVW. An example of CDR3 from TCRA chain: CAASGNTGNQFYF 
 
-![](https://sergheimangul.files.wordpress.com/2016/10/imrep.png)
+![Overview of ImReP](https://sergheimangul.files.wordpress.com/2016/10/imrep.png)
 
 
 ## microbiomeProfile directory
