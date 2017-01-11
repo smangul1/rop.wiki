@@ -111,13 +111,13 @@ An example of ImRep output:
 -rw-r--r-- 1 serghei eeskin 25248 Jan 10 15:33 unmapped_afterImmune.fasta
 ```
 
-Where, full_cdr3.txt  files containing full-length CDR3 sequences and corresponding V(D)J recombinations. Full-length CDR3 sequences are assembled from reads spanning V(D)J recombinations (Figure Overview of ImReP b), i.e. a read with one end mapped to V gene and another end mapped to J gene.  
+Where, full_cdr3.txt  files containing full-length CDR3 sequences and corresponding V(D)J recombinations. Full-length CDR3 sequences are assembled from reads spanning V(D)J recombinations (Figure 1.b), i.e. a read with one end mapped to V gene and another end mapped to J gene.  Full-length CDR3 are also assembled from reads overlapping only V or J gene. Such reads are matched based on the overlap of CDR3 sequence and assembled into full-length CDR3 sequences (Figure 1.c). In case, of no match between such reads, we report partial CDR3s, i.e. CDR3 inferred from read only overlapping V gene or read overlapping only J gene. 
 
-
-CDR3 is defined as the sequence of amino acids between the cysteine on the left and phenylalanine (for TCR and BCR(IG)) or tryptophan (for IGH) on the right of the junction. An example of CDR3 from IGH chain : CARQGFINGSSGRWYYGMDVW. An example of CDR3 from TCRA chain: CAASGNTGNQFYF 
+CDR3s are defined as sequences of amino acids between the cysteine on the left and phenylalanine (for TCR and BCR(IG)) or tryptophan (for IGH) on the right of the junction. An example of CDR3 from IGH chain: CARQGFINGSSGRWYYGMDVW. An example of CDR3 from TCRA chain: CAASGNTGNQFYF 
 
 ![Overview of ImReP](https://sergheimangul.files.wordpress.com/2016/10/imrep.png)
 
+Figure 1. Overview of ImReP. 
 
 ## microbiomeProfile directory
 
