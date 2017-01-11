@@ -1,5 +1,5 @@
 
-Here we describe the output structure of the ROP pipeline. The details of the ROP pipeline are explain [here] (https://github.com/smangul1/rop/wiki/What-is-ROP). The ROP output consist of six directories corresponding to six steps of the ROP analysis of the unmapped reads. Additionally it contains two directories corresponding to optional modules to characterize the mapped reads. 
+Here we describe the output structure of the ROP protocol. The details of the ROP protocol are explain [here] (https://github.com/smangul1/rop/wiki/What-is-ROP). The ROP output consists of six directories corresponding to six steps of the ROP analysis of the unmapped reads. Additionally, it contains two directories corresponding to optional modules to characterize the mapped reads. 
 
 This is the typical output of the ROP pipeline
 
@@ -94,45 +94,30 @@ This directory contains the output of Step 4 (Non-co-linear (NCL) RNA profiling)
 
 ## antibodyProfile directory
 
-This directory contains the output of [Step 5. B and T lymphocytes profiling](https://github.com/smangul1/rop/wiki/What-is-ROP%3F). It contains a separate directory for B cell receptors (BCR) : `BCR` directory and a separate directory for T cell receptor (TCR) :  `TCR` directory. 
+This directory contains the output of [Step 5. B and T lymphocytes profiling](https://github.com/smangul1/rop/wiki/What-is-ROP%3F). 
 
-BCR directory contains:
+Starting from release ROP v1.0.6 we are using in-house tool to detect reads spanning V(D)J recombination to quantify individual immune response. 
 
-* IGH a directory for immunoglobulin heavy locus profile 
-* IGK a directory for immunoglobulin kappa locus
-* IGL a directory for immunoglobulin lambda locus profile 
+Details about ImReP output are available at: https://github.com/mandricigor/imrep/wiki/ImReP-output 
 
-TCR directory contains:
 
-* TCRA a directory for T cell receptor alpha locus
-* TCRB a directory for T cell receptor beta locus
-* TCRG a directory for T cell receptor gamma locus
-* TCRD a directory for T cell receptor delta locus
-
-Reads spanning antigen receptor gene rearrangement in the variable domain are identified using [IgBLAST](http://mirrors.vbi.vt.edu/mirrors/ftp.ncbi.nih.gov/blast/executables/igblast/release/1.4.0/).  IgBLAST reports
-alignment of the reads to the variable (V) gene, the diversity (D) gene and the joining (J) gene, or the recombination of those. Reads alignment is saved into the `_igblast.csv` (modified tabular output format 6).
-
-n | id| What does it mean? 
-:-- | :-- | :--
-0 | VDJ | gene segment 
-1 | qseqid |read name  
-2 | sseqid |reference genome   
-3 | pident |percentage of identical matches  
-4 | length |alignment length
-5 | mismatch | number of mismatches
-6|	 gapopen	| number of gap openings
- 7|	 qstart	| start of alignment in query
- 8|	 qend	| end of alignment in query
- 9|	 sstart	| start of alignment in subject
- 10|	 send	| end of alignment in subject
- 11|	 evalue	| expect value
- 12|	 bitscore	| bit score
-
-An example of the unmapped read aligned to the immunoglobulin heavy variable 1-46 gene (IGHV1-46)
+An example of ImRep output:
 
 ```
-V       SRR1146076.56325        IGHV1-46*01     93.67   79      5       0       0       1       79      203     281     7e-27     109
+-rw-r--r-- 1 serghei eeskin     0 Jan 10 15:33 full_cdr3.txt
+-rw-r--r-- 1 serghei eeskin   229 Jan 10 15:33 immune_read_names.txt
+-rw-r--r-- 1 serghei eeskin     0 Jan 10 15:33 output.txt
+-rw-r--r-- 1 serghei eeskin  1181 Jan 10 15:33 partial_cdr3.txt
+-rw-r--r-- 1 serghei eeskin 25248 Jan 10 15:33 unmapped_afterImmune.fasta
 ```
+
+Where, full_cdr3.txt  files containing full-length CDR3 sequences and corresponding V(D)J recombinations. Full-length CDR3 sequences are assembled from reads spanning V(D)J recombinations, i.e. portion of the read mapped to V gene and a portion of the read mapped to J gene.  
+
+
+CDR3 is defined as the sequence of amino acids between the cysteine on the left and phenylalanine (for TCR and BCR(IG)) or tryptophan (for IGH) on the right of the junction.
+
+![](https://sergheimangul.files.wordpress.com/2016/10/imrep.png)
+
 
 ## microbiomeProfile directory
 
