@@ -15,7 +15,7 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 * [Get started] (https://github.com/smangul1/rop/wiki/Get-started)
 * [ROP analysis: one RNA-Seq sample] (https://github.com/smangul1/rop/wiki/ROP-analysis:--one-RNA-Seq-sample)
 * [How to run ROP for mouse] (https://github.com/smangul1/rop/wiki/How-to-run-ROP-for-mouse)
-*[ROP analysis via qsub] (https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
+* [**NEW!!!**ROP analysis via qsub] (https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
 * [ROP analysis of multiple samples via qsub array] (https://github.com/smangul1/rop/wiki/ROP-analysis-of-multiple-samples-via-qsub-array)
 * [**NEW!!!** ImRep across multiple samples](https://github.com/smangul1/rop/wiki/ImRep-across-multiple-samples)
 * [ROP input details] (https://github.com/smangul1/rop/wiki/ROP-input-details)
