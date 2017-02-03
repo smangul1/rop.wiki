@@ -11,7 +11,7 @@ Prior to running qsub complete the following steps:
 ls *fastq | awk -F ".fasta" '{print $1}'>sample.txt 
 ```
 
-*Create a run.sh file for each sample that will be run.
+* Create a run.sh file for each sample that will be run.
 
 ```
 #general example
