@@ -18,9 +18,16 @@ ls *fastq | awk -F ".fasta" '{print $1}'>sample.txt
 while read line; do echo "<your command here>" > run_${line}.sh; done < <path to file with all sample names>
 
 #implementation for ROP tool
-while read line; do echo "python /u/home/s/serghei/code2/rop/rop.py --qsubArray --skipQC /u/home/b/brigitta/scratch/gtex/data/${line}.fasta $PWD/${line}" > run_${line}.sh; done<../sample.txt
+while read line; do echo "python /u/home/s/serghei/code2/rop/rop.py /u/home/b/brigitta/scratch/gtex/data/${line}.fastq /u/home/b/brigitta/scratch/gtex/out/${line}" > run_${line}.sh; done<sample.txt
 
 ```
+
+Where 
+* /u/home/s/serghei/code2/ - directory where rop is installed
+* /u/home/b/brigitta/scratch/gtex/data/ - dir where fastq files are 
+* /u/home/b/brigitta/scratch/gtex/out/ - dir where you want to save the results
+
+
 
 For each run.sh file created, generate a command to run each file and store it on a separate line in a file called all.sh
 
