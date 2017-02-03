@@ -29,7 +29,11 @@ tar -xvf skinExample.tar
 Now you have skin RNA-Seq sample under the dat directory. Remember that you are located under data directory. Go back to rop directory and run `rop.py` from there. 
 
 ROP is an intensive pipeline requiring substantial amount of computations resources. Thus we don't recommend to run ROP from login nodes. Please check the policy of your cluster, from where to run the ROP pipeline. For hoffman2 (UCLA cluster) read the policy [here] (http://www.hoffman2.idre.ucla.edu/computing/interactive-session/). 
+For hoffman2 run this command to get an interactive session : 
 
+```
+qrsh -l h_rt=4:00:00
+```
 
 ROP requires two mandatory command line arguments, i.e. (1) the unmapped reads and (2) the directory to save the results of ROP.
 
