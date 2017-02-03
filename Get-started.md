@@ -28,7 +28,7 @@ tar -xvf skinExample.tar
 
 Now you have skin RNA-Seq sample under the dat directory. Remember that you are located under data directory. Go back to rop directory and run `rop.py` from there. 
 
-ROP is an intensive pipeline requiring substantial amount of computations resources. Thus we don't recommend to run ROP from login nodes. Please check the policy of your cluster, from where to run the ROP pipeline. For hoffman2 (UCLA cluster) read the policy [here] (http://ccn.ucla.edu/wiki/index.php/Hoffman2:Interactive_Sessions). 
+ROP is an intensive pipeline requiring substantial amount of computations resources. Thus we don't recommend to run ROP from login nodes. Please check the policy of your cluster, from where to run the ROP pipeline. For hoffman2 (UCLA cluster) read the policy [here] (http://www.hoffman2.idre.ucla.edu/computing/interactive-session/). 
 
 
 ROP requires two mandatory command line arguments, i.e. (1) the unmapped reads and (2) the directory to save the results of ROP.
@@ -42,7 +42,7 @@ usage: python rop.py [-h] [--qsub] [--qsubArray] [--maui]
                      unmappedReads dir
 ```
 
-To test ROP for the small training data use the following command under the ROP directory, where results will be saved to example/ropOut/ directory
+To test ROP for the small training data (toy example) use the following command under the ROP directory, where results will be saved to example/ropOut/ directory. Make
 
 ```
 python rop.py example/unmappedExample.fastq example/ropOut/
