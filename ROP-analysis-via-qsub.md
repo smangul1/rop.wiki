@@ -21,3 +21,14 @@ while read line; do echo "<your command here>" > run_${line}.sh; done < <path to
 while read line; do echo "python /u/home/s/serghei/code2/rop/rop.py --qsubArray --skipQC /u/home/b/brigitta/scratch/gtex/data/${line}.fasta $PWD/${line}" > run_${line}.sh; done<../sample.txt
 
 ```
+
+For each run.sh file created, generate a command to run each file and store it on a separate line in a file called all.sh
+
+```
+ls run*sh | awk '{i+=1;print "qsub -cwd -V -N name"i" -l h_data=16G,time=24:00:00 "$1}' > all.sh
+```
+
+where 
+* name is the name of the jobs
+* 16G is the amount of memory you would like to use for each job
+* 24:00:00 is the time you would like to require for each job. 
