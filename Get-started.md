@@ -35,6 +35,9 @@ For hoffman2 run this command to get an interactive session :
 qrsh -l h_rt=4:00:00
 ```
 
+
+Alternatively, you may consider runing the ROP analysis via qsub. More details are available at [https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub](https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
+
 ROP requires two mandatory command line arguments, i.e. (1) the unmapped reads and (2) the directory to save the results of ROP.
 
 ```
