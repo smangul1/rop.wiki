@@ -1,0 +1,23 @@
+Here we describe how to run ROP for multiple samples using qsub (hoffman2). Consider using this approach if the number of samples is high. This is also alternative to getting an interactive session node for each sample. 
+
+Prior to running qsub complete the following steps: 
+
+* Run a single sample from the command line to make sure there are no unexpected errors.
+
+* Create a text file with all of the file names (no extensions) that will be run
+
+
+```
+ls *fastq | awk -F ".fasta" '{print $1}'>sample.txt 
+```
+
+*Create a run.sh file for each sample that will be run.
+
+```
+#general example
+while read line; do echo "<your command here>" > run_${line}.sh; done < <path to file with all sample names>
+
+#implementation for ROP tool
+while read line; do echo "python /u/home/s/serghei/code2/rop/rop.py --qsubArray --skipQC /u/home/b/brigitta/scratch/gtex/data/${line}.fasta $PWD/${line}" > run_${line}.sh; done<../sample.txt
+
+```
