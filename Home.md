@@ -17,6 +17,7 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 * [How to run ROP for mouse] (https://github.com/smangul1/rop/wiki/How-to-run-ROP-for-mouse)
 * [**NEW!!!**ROP analysis via qsub] (https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
 * [ROP analysis of multiple samples via qsub array] (https://github.com/smangul1/rop/wiki/ROP-analysis-of-multiple-samples-via-qsub-array)
+* [**NEW!!!** Immune profiling by ROP (ImReP)](https://github.com/smangul1/rop/wiki/Immune-profiling-by-ROP-(ImReP))
 * [**NEW!!!** ImRep across multiple samples](https://github.com/smangul1/rop/wiki/ImRep-across-multiple-samples)
 * [ROP input details] (https://github.com/smangul1/rop/wiki/ROP-input-details)
 * [ROP output details] (https://github.com/smangul1/rop/wiki/ROP-output-details)
