@@ -32,7 +32,7 @@ ROP is an intensive pipeline requiring substantial amount of computations resour
 For hoffman2 run this command to get an interactive session : 
 
 ```
-qrsh -l h_rt=4:00:00
+qrsh -l h_data=16G,h_rt=4:00:00
 ```
 
 
