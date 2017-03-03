@@ -16,10 +16,10 @@ cd tutorial
 mkdir data
 ```
 
-Now, download the unmapped reads from RNA-Seq
+Now, download the unmapped reads from RNA-Seq (please see https://github.com/prasmussen/gdrive regarding the gdrive utility)
 
 ```
-wget https://googledrive.com/host/0B_NUyiE86yDwaUxoVjhlSjN5SkE/skinExample.tar
+gdrive download 0B_NUyiE86yDwdFFwZWFTck9QQjg
 tar -xvf skinExample.tar
 ```
 
