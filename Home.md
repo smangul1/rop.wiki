@@ -1,7 +1,5 @@
 #ROP Tutorial
 
-Update 1/10/2017: ROP tutorial has been updated to reflect changes in release 1.0.6
-
 
 This tutorial focuses on performing a comprehensive analysis of unmapped reads to profile repeats, circRNAs, gene fusions, trans-splicing events, recombined B/T-cell receptor sequences and microbial communities. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) pipeline to explore the unmapped reads left from your study.
 
