@@ -22,13 +22,13 @@ while read line; do echo "python /u/home/s/serghei/code2/rop/rop.py --qsubArray 
 - For each *run.sh*  file created, generate a command to run each file and store it on a separate line in a file called *myFunc.sh*
 
 ```
-ls */run*sh | awk '{i+=1;print "if [ $1 == "i" ];then ./"$1" ;fi"}' > myFunc.sh
+ls run*sh | awk '{i+=1;print "if [ $1 == "i" ];then ./"$1" ;fi"}' > myFunc.sh
 ```
 
 - Copy the file *myFuncFastWrapper.sh* from the ROP tool (/rop/source) to the current directory 
 
 ```
-cp /u/home/s/serghei/code2/rop/myFuncFastWrapper.sh ./
+cp /u/home/s/serghei/code2/rop/source/myFuncFastWrapper.sh ./
 ```
 - Change file permissions as necessary
 ```
