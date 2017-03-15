@@ -50,6 +50,6 @@ wc -l myFunc.sh
 qsub -cwd -V -N <your job name> -l h_data=<memory needed per job>,time=<time needed per job> -t 1-<number of samples>:1 myFuncFastWrapper.sh
 
 #implementation 
-qsub -cwd -V -N rop -l h_data=12G,time=04:00:00 -t 1-176:1 myFuncFastWrapper.sh
+qsub -cwd -V -N rarev -l h_data=12G,time=12:00:00 -t 1-3814:1 myFuncFastWrapper.sh
 ```
 
