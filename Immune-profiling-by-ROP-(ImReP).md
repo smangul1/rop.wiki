@@ -1,4 +1,4 @@
-Some mapping tools produce partially-mapped reads (i.e. STAR). Such reads are not among the unmapped reads, thus ImReP will miss them. Such reads can be useful to assemble clonotypes from B and T cell receptors
+Some mapping tools produce partially-mapped reads (i.e. STAR). In case read is mapped to BCR or TCR genes and is partially mapped to V or J gene, such read may contain CDR3 sequence and be used to assemble full-length CDR3 sequences. Because this read is not among the unmapped reads, ImReP will miss it. 
 
 Starting from release 1.0.7 we offer rop-imrep.sh and rop-imrepGRCh38.sh, which will extract reads mapped to BCR and TCR loci and will merge with the unmapped reads to perform immune profiling using ImReP.
 
