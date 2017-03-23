@@ -39,3 +39,9 @@ where
 * name is the name of the jobs
 * 16G is the amount of memory you would like to use for each job
 * 24:00:00 is the time you would like to require for each job. 
+
+To run all.sh you can use 
+
+```
+nohup all.sh &
+```
