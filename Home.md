@@ -1,4 +1,4 @@
-#ROP Tutorial
+# ROP Tutorial
 
 
 This tutorial focuses on performing a comprehensive analysis of unmapped reads to profile repeats, circRNAs, gene fusions, trans-splicing events, recombined B/T-cell receptor sequences and microbial communities. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) to explore the unmapped reads left from your study.
@@ -12,7 +12,7 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 * [Get started](https://github.com/smangul1/rop/wiki/Get-started)
 * [ROP analysis: one RNA-Seq sample](https://github.com/smangul1/rop/wiki/ROP-analysis:--one-RNA-Seq-sample)
 * [How to run ROP for mouse](https://github.com/smangul1/rop/wiki/How-to-run-ROP-for-mouse)
-* [**NEW!!!**ROP analysis via qsub](https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
+* [ROP analysis via qsub](https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
 * [ROP analysis of multiple samples via qsub array](https://github.com/smangul1/rop/wiki/ROP-analysis-of-multiple-samples-via-qsub-array)
 * [Immune profiling by ROP (ImReP)](https://github.com/smangul1/rop/wiki/Immune-profiling-by-ROP-(ImReP))
 * [ImRep across multiple samples](https://github.com/smangul1/rop/wiki/ImRep-across-multiple-samples)
