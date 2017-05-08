@@ -53,3 +53,15 @@ qsub -cwd -V -N <your job name> -l h_data=<memory needed per job>,time=<time nee
 qsub -cwd -V -N rarev -l h_data=12G,time=12:00:00 -t 1-3814:1 myFuncFastWrapper.sh
 ```
 
+To check the status:
+
+```
+qstat | grep serghei 
+Example
+2373727 0.00000 fiona1     serghei      qw    05/08/2017 13:47:47                                    1 1
+Where,
+qw - job in the waiting list 
+r - running 
+```
+
+
