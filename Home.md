@@ -3,7 +3,11 @@
 ## Quick Start 
 Read Origin Protocol (ROP) is aimed to discover the source of all reads, which originated from complex RNA molecules, recombinant B and T cell receptors and microbial communities.
  
-- Download ROP by running `github clone https://github.com/smangul1/rop.git`
+- Download ROP using
+```
+github clone https://github.com/smangul1/rop.git
+```
+
 - Install ROP by running `./install.sh` in the ROP directory
 - Run ROP by a single command like so:
 
