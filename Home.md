@@ -1,4 +1,15 @@
-# Comprehensive analysis of RNA-Seq data using ROP
+#  Read Origin Protocol 
+
+## Quick Start 
+Read Origin Protocol (ROP) is aimed to discover the source of all reads, which originated from complex RNA molecules, recombinant B and T cell receptors and microbial communities.
+ 
+Download ROP by running `github clone https://github.com/smangul1/rop.git`
+Install ROP by running `./install.sh` in the ROP directory
+Run ROP by a single command like so:
+
+```
+python rop.py example/unmappedExample.fastq example/ropOut/
+```
 
 
 This tutorial focuses on performing a comprehensive analysis of unmapped reads to profile repeats, circRNAs, gene fusions, trans-splicing events, recombined B/T-cell receptor sequences and microbial communities. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) to explore the unmapped reads left from your study.
