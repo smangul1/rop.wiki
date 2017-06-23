@@ -10,8 +10,15 @@ github clone https://github.com/smangul1/rop.git
 Install ROP from the base directory
 
 ```
+cd rop
 ./install.sh
 ```
+
+Download reference database 
+```
+python getDB.py ~/
+```
+
 Run ROP analysis by a single command
 
 ```
