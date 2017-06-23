@@ -3,7 +3,8 @@
 ## Quick Start 
 Read Origin Protocol (ROP) is aimed to discover the source of all reads, which originated from complex RNA molecules, recombinant B and T cell receptors and microbial communities.
  
-- Download ROP using
+- Download the latest version of ROP
+
 ```
 github clone https://github.com/smangul1/rop.git
 ```
