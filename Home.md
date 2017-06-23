@@ -1,7 +1,7 @@
-#  Read Origin Protocol 
+#  ROP : Read Origin Protocol 
 
 ## Quick Start 
-Read Origin Protocol (ROP) discovers the source of unmapped reads, which originated from complex RNA molecules, recombinant B and T cell receptors and microbial communities.
+ROP discovers the source of unmapped reads, which originated from complex RNA molecules, recombinant B and T cell receptors and microbial communities.
  
 How to download the latest version of ROP
 
