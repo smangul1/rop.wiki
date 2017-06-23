@@ -1,4 +1,4 @@
-## Comprehensive analysis of RNA-Seq data using Read Origin Protocol
+# Comprehensive analysis of RNA-Seq data using ROP
 
 
 This tutorial focuses on performing a comprehensive analysis of unmapped reads to profile repeats, circRNAs, gene fusions, trans-splicing events, recombined B/T-cell receptor sequences and microbial communities. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) to explore the unmapped reads left from your study.
