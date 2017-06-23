@@ -9,7 +9,11 @@ Read Origin Protocol (ROP) is aimed to discover the source of all reads, which o
 github clone https://github.com/smangul1/rop.git
 ```
 
-- Install ROP by running `./install.sh` in the ROP directory
+- Install ROP in the base installation directory
+
+```
+./install.sh
+```
 - Run ROP by a single command like so:
 
 ```
