@@ -45,12 +45,8 @@ The 'dumpster diving' profile of unmapped reads output by our method is not limi
 
 
 
-In general case, you need to map the reads with any of available high-throughput aligners (e.g. STAR, tophat2) and save unmapped reads in .bam (binary format, requires less space) or .fastq (text format). The instructions how to map the reads and save the unmapped reads are provided in the ROP tutorial. The benchmarking of RNA aligners is provided in the recent Nature Methods study : Baruzzo, Giacomo, et al. "Simulation-based comprehensive benchmarking of RNA-seq aligners." Nature methods 14.2 (2017): 135-139.
 
-
-
-
-This tutorial focuses on performing a comprehensive analysis of unmapped reads to profile repeats, circRNAs, gene fusions, trans-splicing events, recombined B/T-cell receptor sequences and microbial communities. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) to explore the unmapped reads left from your study.
+This tutorial focuses on performing a comprehensive analysis of unmapped reads using ROP. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) to explore the unmapped reads left from your study.
 
 We assume you have a basic knowledge of sequence analysis and of Unix-based operating systems (although you should be able to run the pipeline on MacOS, some commands may require modification). If you have limited knowledge of UNIX, we encourage you to follow the [Unix Tutorial](https://github.com/smangul1/rop/wiki/UNIX-Tutorial). 
 
