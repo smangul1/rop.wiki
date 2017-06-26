@@ -1,6 +1,6 @@
 #  ROP : Read Origin Protocol 
 
-![](https://github.com/smangul1/rop/blob/master/docs/rop.png | width=100)
+![](https://github.com/smangul1/rop/blob/master/docs/rop.png =100x20)
 
 
 ## Quick Start 
