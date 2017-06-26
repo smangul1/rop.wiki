@@ -15,7 +15,7 @@
 * [Source of every last read](https://github.com/smangul1/rop/wiki/Source-of-every-last-read)
 * [Additional options](https://github.com/smangul1/rop/wiki/Additional-options)
 * [Additional options (gprofile)](https://github.com/smangul1/rop/wiki/Additional-options-(gprofile))
-* [**NEW!!!** Assigning multi mapped reads into genomic categories (gprofile)](https://github.com/smangul1/rop/wiki/Assigning-multi-mapped-reads-into-genomic-categories-(gprofile))
+* [Assigning multi mapped reads into genomic categories (gprofile)](https://github.com/smangul1/rop/wiki/Assigning-multi-mapped-reads-into-genomic-categories-(gprofile))
 * [How to calculate immune diversity?](https://github.com/smangul1/rop/wiki/How-to-calculate-immune-diversity%3F)
 * [How to run hyper editing pipeline?](https://github.com/smangul1/rop/wiki/How-to-run-hyper-editing-pipeline)
 * [Summary statistics for lost repeat elements](https://github.com/smangul1/rop/wiki/Summary-statistics-for-lost-repeat-elements)
