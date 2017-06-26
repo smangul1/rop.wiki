@@ -32,13 +32,18 @@ Use the sidebar on the right to navigate ROP tutorial.
 
 # What is ROP
 
-ROP is a computational protocol aimed to discover the source of all reads, which originate from complex RNA molecules, recombinant B and T cell receptors and microbial communities. The ROP accounts for 99.9% of all reads across poly(A) and ribo-depletion protocols, compared to 83.8% by conventional mapping-based protocols. ROP profiles 
+ROP is a computational protocol aimed to discover the source of all unmapped, which originate from complex RNA molecules, recombinant B and T cell receptors and microbial communities. We have tested ROP on 1 trillion reads from 10641 RNA-Seq samples across at least 54 tissues and 2630 individuals.  The ROP accounts for 99.9% of all reads, compared to 82.9% by conventional mapping-based protocols. ROP is able to profile: 
 - repeats
+- hyper-edited RNAs
 - circRNAs, gene fusions, trans-splicing events
-- recombined B and T cell receptor retetoires
+- recombined B and T cell receptor repertoires
 - microbial communities. 
 
 The 'dumpster diving' profile of unmapped reads output by our method is not limited to RNA-Seq technology and may be applied to whole-exome and whole-genome sequencing.
+
+
+
+
 
 In general case, you need to map the reads with any of available high-throughput aligners (e.g. STAR, tophat2) and save unmapped reads in .bam (binary format, requires less space) or .fastq (text format). The instructions how to map the reads and save the unmapped reads are provided in the ROP tutorial. The benchmarking of RNA aligners is provided in the recent Nature Methods study : Baruzzo, Giacomo, et al. "Simulation-based comprehensive benchmarking of RNA-seq aligners." Nature methods 14.2 (2017): 135-139.
 
