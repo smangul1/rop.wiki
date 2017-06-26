@@ -22,5 +22,6 @@
 * [Summary statistics for lost repeat elements](https://github.com/smangul1/rop/wiki/Extend-or-improve-ROP)
 * [Extend and improve ROP](https://github.com/smangul1/rop/wiki/Extend-and-improve-ROP)
 * [Retired features](https://github.com/smangul1/rop/wiki/Retired-features)
+* [Databases](https://github.com/smangul1/rop/wiki/Databases)
 * [About](https://github.com/smangul1/rop/wiki/About)
 
