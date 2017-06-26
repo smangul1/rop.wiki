@@ -30,7 +30,7 @@ python rop.py example/unmappedExample.fastq example/ropOut/
 
 Find ROP analysis in `example/ropOut/` directory. Learn more about ROP output  [here](https://github.com/smangul1/rop/wiki/ROP-output-details) 
 
-Use the sidebar on the right to navigate ROP tutorial. 
+Use the sidebar on the right to navigate ROP tutorial. Get started with a toy example of 2000 reads distributed with ROP package. 
 
 # What is ROP
 
