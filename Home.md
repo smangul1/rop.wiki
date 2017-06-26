@@ -44,7 +44,7 @@ The 'dumpster diving' profile of unmapped reads output by our method is not limi
 
 # Preprint 
 
-Mangul, Serghei, et al. "Comprehensive analysis of RNA-sequencing to find the source of 1 trillion reads across diverse adult human tissues." bioRxiv (2016): 053041.
+[Comprehensive analysis of RNA-sequencing to find the source of 1 trillion reads across diverse adult human tissues](http://biorxiv.org/content/early/2017/06/12/053041.article-metrics)
 
 # Presentations
 
