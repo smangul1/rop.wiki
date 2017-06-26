@@ -46,32 +46,6 @@ The 'dumpster diving' profile of unmapped reads output by our method is not limi
 
 
 
-This tutorial focuses on performing a comprehensive analysis of unmapped reads using ROP. This tutorial is a step-by-step description of the ROP (Read Origin Protocol) to explore the unmapped reads left from your study.
-
-We assume you have a basic knowledge of sequence analysis and of Unix-based operating systems (although you should be able to run the pipeline on MacOS, some commands may require modification). If you have limited knowledge of UNIX, we encourage you to follow the [Unix Tutorial](https://github.com/smangul1/rop/wiki/UNIX-Tutorial). 
-
-* [What is ROP?](https://github.com/smangul1/rop/wiki/What-is-ROP%3F)
-* [How ROP works?](https://github.com/smangul1/rop/wiki/How-ROP-works%3F)
-* [How to install ROP?](https://github.com/smangul1/rop/wiki/How-to-install-ROP%3F)
-* [Unix Tutorial](https://github.com/smangul1/rop/wiki/UNIX-Tutorial)
-* [Get started](https://github.com/smangul1/rop/wiki/Get-started)
-* [ROP analysis: one RNA-Seq sample](https://github.com/smangul1/rop/wiki/ROP-analysis:--one-RNA-Seq-sample)
-* [How to run ROP for mouse](https://github.com/smangul1/rop/wiki/How-to-run-ROP-for-mouse)
-* [ROP analysis via qsub](https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
-* [ROP analysis of multiple samples via qsub array](https://github.com/smangul1/rop/wiki/ROP-analysis-of-multiple-samples-via-qsub-array)
-* [Immune profiling by ROP (ImReP)](https://github.com/smangul1/rop/wiki/Immune-profiling-by-ROP-(ImReP))
-* [ImRep across multiple samples](https://github.com/smangul1/rop/wiki/ImRep-across-multiple-samples)
-* [ROP input details](https://github.com/smangul1/rop/wiki/ROP-input-details)
-* [ROP output details](https://github.com/smangul1/rop/wiki/ROP-output-details)
-* [How to map reads and save unmapped reads?](https://github.com/smangul1/rop/wiki/How-to-map-reads-and-save-unmapped-reads)
-* [Source of every last read](https://github.com/smangul1/rop/wiki/Source-of-every-last-read)
-* [Additional options](https://github.com/smangul1/rop/wiki/Additional-options)
-* [Additional options (gprofile)](https://github.com/smangul1/rop/wiki/Additional-options-(gprofile))
-* [**NEW!!!** Assigning multi mapped reads into genomic categories (gprofile)](https://github.com/smangul1/rop/wiki/Assigning-multi-mapped-reads-into-genomic-categories-(gprofile))
-* [How to calculate immune diversity?](https://github.com/smangul1/rop/wiki/How-to-calculate-immune-diversity%3F)
-* [How to run hyper editing pipeline?](https://github.com/smangul1/rop/wiki/How-to-run-hyper-editing-pipeline)
-* [Summary statistics for lost repeat elements](https://github.com/smangul1/rop/wiki/Summary-statistics-for-lost-repeat-elements)
-
 The following wiki articles refer to the features which are no longer supported:
 
 * [ROP output details (IgBLAST)](https://github.com/smangul1/rop/wiki/ROP-output-details-(IgBLAST))
