@@ -43,19 +43,6 @@ The 'dumpster diving' profile of unmapped reads output by our method is not limi
 
 
 
-
-
-
-The following wiki articles refer to the features which are no longer supported:
-
-* [ROP output details (IgBLAST)](https://github.com/smangul1/rop/wiki/ROP-output-details-(IgBLAST))
-
-The following wiki articles are prepared to help those, who are planning to extend or improve ROP tool.  
- 
-* [How to prepare the ROP reference database for a new organism](https://github.com/smangul1/rop/wiki/How-to-prepare-the-ROP-reference-database-for-a-new-organism)
-* [How to prepare gene annotations for gprofile](https://github.com/smangul1/rop/wiki/How-to-prepare-gene-annotations-for-gprofile)
-
-
-
+# Contact Us
 
 Please do not hesitate to contact us (smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
