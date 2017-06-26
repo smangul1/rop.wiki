@@ -15,3 +15,14 @@ We use GTF files generated from the RepeatMasker annotations by Jin, Ying, et al
 Prepared repeat annotations (bed formatted file) are available at https://github.com/smangul1/rop/tree/master/source/rprofile/annotations/human/bedPreparedhg19_rmsk_TE_prepared_noCDS.bed.gz
 
 The prepared repeat annotations contain 8 Classes and 43 Families.
+
+# Third Party Software
+
+ROP is distributed with several open source components that were developed by other groups. These components are (c) their respective developers and are redistributed with ROP to provide ease-of-use. Please see the list of tools (not exhaustive) for licensing details:
+
+- [SEQLEAN](https://sourceforge.net/projects/seqclean/)
+- [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
+- [BWA](http://bio-bwa.sourceforge.net/)
+- [CIRI](https://sourceforge.net/projects/ciri/)
+- [Samtools](http://www.htslib.org/)
+
