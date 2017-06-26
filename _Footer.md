@@ -1,1 +1,1 @@
-ROP is ready at https://sergheimangul.wordpress.com/rop/
+Download ROP
