@@ -41,7 +41,9 @@ ROP is a computational protocol aimed to discover the source of all unmapped, wh
 
 The 'dumpster diving' profile of unmapped reads output by our method is not limited to RNA-Seq technology and may be applied to whole-exome and whole-genome sequencing.
 
+# Presentations
 
+Slides from my talk at ASHG are available here https://sergheimangul.files.wordpress.com/2016/10/ashg2016_public.pdf
 
 # Contact Us
 
