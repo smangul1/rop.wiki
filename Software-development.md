@@ -7,7 +7,7 @@ This software was developed by
 
 Through the process of ROP development, we have got help from various individuals, to whom we are very thankful. Please see the list of people (not exhaustive), who helped with software development:
 
-UCLA Bruins-In-Genomics (B.I.G.) Summer Program, 2016
+[B.I.G. Summer](https://qcb.ucla.edu/big-summer/), 2016
 - Jeremy Rotman, jrotman@ucla.edu
 - Benjamin Statz, btstatz@gmail.com, 
 - William Van Der Wey, wvanderwey@ucla.edu
