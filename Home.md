@@ -63,5 +63,5 @@ Please do not hesitate to contact us (smangul@ucla.edu) if you have any comments
 
 See the [LICENCE.txt](https://github.com/smangul1/rop/blob/master/LICENSE.txt) file
 
-# Software development
-[List](https://github.com/smangul1/rop/wiki/Software-development) of individuals contributed to the ROP development
+# [Software development](https://github.com/smangul1/rop/wiki/Software-development)
+
