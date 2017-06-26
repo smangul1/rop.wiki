@@ -57,3 +57,7 @@ Slides from my talk at ASHG are available [here](https://sergheimangul.files.wor
 # Contact Us
 
 Please do not hesitate to contact us (smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
+
+# Licence
+
+See the [LICENCE.txt](https://github.com/smangul1/rop/blob/master/LICENSE.txt) file
