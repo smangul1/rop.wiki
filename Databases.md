@@ -8,3 +8,8 @@ ROP uses the following reference databases:
 - [NCBI viral reference genomes](https://ftp.ncbi.nlm.nih.gov/genomes/Viruses)
 - [EuPathDB  eukaryotic reference genomes](http://eupathdb.org/eupathdb/)
 - [Repeat annotations](http://labshare.cshl.edu/shares/mhammelllab/www-data/TEToolkit/TE_GTF/)
+
+# Repeats
+We use GTF files generated from the RepeatMasker annotations by Jin, Ying, et al. and downloaded from http://labshare.cshl.edu/shares/mhammelllab/www-data/TEToolkit/TE_GTF/.  Repeat elements overlapping CDS regions are excluded from the analysis. We filtered out 6,873 repeat elements overlapping CDS regions.
+
+Prepared repeat annotations (bed formatted file) are available here. The prepared repeat annotations contain 8 Classes and 43 Families.
