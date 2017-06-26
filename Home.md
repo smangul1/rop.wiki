@@ -43,7 +43,7 @@ The 'dumpster diving' profile of unmapped reads output by our method is not limi
 
 # Presentations
 
-Slides from my talk at ASHG are available here https://sergheimangul.files.wordpress.com/2016/10/ashg2016_public.pdf
+Slides from my talk at ASHG are available [here](https://sergheimangul.files.wordpress.com/2016/10/ashg2016_public.pdf) 
 
 # Contact Us
 
