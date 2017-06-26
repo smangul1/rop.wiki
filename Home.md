@@ -8,7 +8,7 @@ ROP discovers the source of unmapped reads, which originated from complex RNA mo
  
 Download ROP using 
 ```
-github clone https://github.com/smangul1/rop.git
+git clone https://github.com/smangul1/rop.git
 ```
 Install ROP from the base directory
 
