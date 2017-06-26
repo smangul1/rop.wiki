@@ -1,6 +1,8 @@
 #  ROP : Read Origin Protocol 
 
-![ROP](https://github.com/smangul1/rop/blob/master/docs/rop.png | width=100)
+![](https://github.com/smangul1/rop/blob/master/docs/rop.png | width=100)
+
+
 ## Quick Start 
 ROP discovers the source of unmapped reads, which originated from complex RNA molecules, recombinant B and T cell receptors and microbial communities.
  
