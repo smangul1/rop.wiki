@@ -19,5 +19,7 @@
 * [How to calculate immune diversity?](https://github.com/smangul1/rop/wiki/How-to-calculate-immune-diversity%3F)
 * [How to run hyper editing pipeline?](https://github.com/smangul1/rop/wiki/How-to-run-hyper-editing-pipeline)
 * [Summary statistics for lost repeat elements](https://github.com/smangul1/rop/wiki/Summary-statistics-for-lost-repeat-elements)
+* [Summary statistics for lost repeat elements](https://github.com/smangul1/rop/wiki/Extend-or-improve-ROP)
+* [Extend and improve ROP](https://github.com/smangul1/rop/wiki/Extend-and-improve-ROP)
 * [About](https://github.com/smangul1/rop/wiki/About)
 
