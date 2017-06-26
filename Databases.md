@@ -10,6 +10,8 @@ ROP uses the following reference databases:
 - [Repeat annotations](http://labshare.cshl.edu/shares/mhammelllab/www-data/TEToolkit/TE_GTF/)
 
 # Repeats
-We use GTF files generated from the RepeatMasker annotations by Jin, Ying, et al. and downloaded from http://labshare.cshl.edu/shares/mhammelllab/www-data/TEToolkit/TE_GTF/.  Repeat elements overlapping CDS regions are excluded from the analysis. We filtered out 6,873 repeat elements overlapping CDS regions.
+- We use GTF files generated from the RepeatMasker annotations by Jin, Ying, et al. and downloaded from http://labshare.cshl.edu/shares/mhammelllab/www-data/TEToolkit/TE_GTF/.  Repeat elements overlapping CDS regions are excluded from the analysis. We filtered out 6,873 repeat elements overlapping CDS regions.
 
-Prepared repeat annotations (bed formatted file) are available at https://drive.google.com/file/d/0Bx1fyWeQo3cORi1UNWhxOW9kYUk/view?pref=2&pli=1. The prepared repeat annotations contain 8 Classes and 43 Families.
+- Prepared repeat annotations (bed formatted file) are available at https://github.com/smangul1/rop/tree/master/source/rprofile/annotations/human/bedPreparedhg19_rmsk_TE_prepared_noCDS.bed.gz
+
+- The prepared repeat annotations contain 8 Classes and 43 Families.
