@@ -37,7 +37,7 @@ ROP is a computational protocol aimed to discover the source of all unmapped, wh
 - hyper-edited RNAs
 - circRNAs, gene fusions, trans-splicing events
 - recombined B and T cell receptor repertoires
-- microbial communities. 
+- microbial communities
 
 The 'dumpster diving' profile of unmapped reads output by our method is not limited to RNA-Seq technology and may be applied to whole-exome and whole-genome sequencing.
 
