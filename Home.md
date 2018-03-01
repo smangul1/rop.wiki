@@ -19,13 +19,13 @@ cd rop
 
 Download reference database 
 ```
-python getDB.py ~/
+./getDB.py ~/
 ```
 
 Run ROP analysis by a single command
 
 ```
-python rop.py example/unmappedExample.fastq example/ropOut/
+rop.py example/unmappedExample.fastq example/ropOut/
 ```
 
 Find ROP analysis in `example/ropOut/` directory. Learn more about ROP output  [here](https://github.com/smangul1/rop/wiki/ROP-output-details) 
