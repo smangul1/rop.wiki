@@ -25,7 +25,7 @@ Download reference database
 Run ROP analysis by a single command
 
 ```
-rop.py example/unmappedExample.fastq example/ropOut/
+./rop.py example/unmappedExample.fastq example/ropOut/
 ```
 
 Find ROP analysis in `example/ropOut/` directory. Learn more about ROP output  [here](https://github.com/smangul1/rop/wiki/ROP-output-details) 
