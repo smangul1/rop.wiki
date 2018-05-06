@@ -3,7 +3,7 @@
 [This page is under construction. Please refer to [https://github.com/smangul1/rop](https://github.com/smangul1/rop) ]
 
 
-![](https://github.com/smangul1/rop/blob/master/rop.png)
+![](https://github.com/smangul1/rop/blob/master/figures/rop.png)
 
 
 ## Quick Start 
