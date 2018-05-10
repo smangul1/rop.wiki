@@ -1,5 +1,13 @@
-To run specific step of ROP, please use `-s` option. Please specify the step to run as follows
+In case you are only interested in a specific analysis (e.g. immune repertoire profiling) you may use the following options : 
 
-```
-lowq rdna reference repeats circrna immune microbiome
-```
+*  `--lowq`. Run lost repeat profiling ONLY
+*  `--rdna`. Run antibody profiling ONLY
+*  `--reference`. Run circular RNA profiling ONLY
+*  `--repeats`. Run microbime profiling ONLY
+*  `--circrna`. Run microbime profiling ONLY
+*  `--immune`. Run microbime profiling ONLY
+*  `--microbiome`. Run microbime profiling ONLY
+
+
+
+
