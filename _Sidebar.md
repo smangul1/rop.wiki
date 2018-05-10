@@ -8,7 +8,8 @@
 * [How to install ROP?](https://github.com/smangul1/rop/wiki/How-to-install-ROP%3F)
 * [Unix Tutorial](https://github.com/smangul1/rop/wiki/UNIX-Tutorial)
 * [Get started](https://github.com/smangul1/rop/wiki/Get-started)
-# [Targeted analysis](https://github.com/smangul1/rop/wiki/Targeted-analysis)
+# Advanced options
+* [Targeted analysis](https://github.com/smangul1/rop/wiki/Targeted-analysis)
 * [ROP analysis: one RNA-Seq sample](https://github.com/smangul1/rop/wiki/ROP-analysis:--one-RNA-Seq-sample)
 * [How to run ROP for mouse](https://github.com/smangul1/rop/wiki/How-to-run-ROP-for-mouse)
 * [ROP analysis via qsub](https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
@@ -21,6 +22,8 @@
 * [Additional options](https://github.com/smangul1/rop/wiki/Additional-options)
 * [How to calculate immune diversity?](https://github.com/smangul1/rop/wiki/How-to-calculate-immune-diversity%3F)
 * [How to run hyper editing pipeline?](https://github.com/smangul1/rop/wiki/How-to-run-hyper-editing-pipeline)
+
+# Additional information
 * [Extend and improve ROP](https://github.com/smangul1/rop/wiki/Extend-and-improve-ROP)
 * [Retired features](https://github.com/smangul1/rop/wiki/Retired-features)
 * [Databases and Third Party Software](https://github.com/smangul1/rop/wiki/Databases)
