@@ -8,6 +8,7 @@
 * [How to install ROP?](https://github.com/smangul1/rop/wiki/How-to-install-ROP%3F)
 * [Unix Tutorial](https://github.com/smangul1/rop/wiki/UNIX-Tutorial)
 * [Get started](https://github.com/smangul1/rop/wiki/Get-started)
+# [Targeted analysis](https://github.com/smangul1/rop/wiki/Targeted-analysis)
 * [ROP analysis: one RNA-Seq sample](https://github.com/smangul1/rop/wiki/ROP-analysis:--one-RNA-Seq-sample)
 * [How to run ROP for mouse](https://github.com/smangul1/rop/wiki/How-to-run-ROP-for-mouse)
 * [ROP analysis via qsub](https://github.com/smangul1/rop/wiki/ROP-analysis-via-qsub)
