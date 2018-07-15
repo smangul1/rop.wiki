@@ -49,10 +49,9 @@ ROP is a computational protocol aimed to discover the source of all unmapped, wh
 The 'dumpster diving' profile of unmapped reads output by our method is not limited to RNA-Seq technology and may be applied to whole-exome and whole-genome sequencing.
 
 
-# Preprint 
+# Referencing ROP 
 
-
-Mangul, Serghei, et al. "[Comprehensive analysis of RNA-sequencing to find the source of 1 trillion reads across diverse adult human tissues](http://biorxiv.org/content/early/2017/06/12/053041)" bioRxiv (2016): 053041.
+Mangul, Serghei, et al. "ROP: Dumpster Diving in RNA-sequencing to find the source of 1 trillion reads across diverse adult human tissues." Genome biology 19.1 (2018): 36.
 
 # Presentations
 
